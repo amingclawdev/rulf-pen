@@ -1,0 +1,480 @@
+{
+  "cases": [
+    {
+      "id": "sense_001",
+      "inputs": {
+        "packet": {
+          "tick": 0,
+          "floor": -1,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "slow",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_002",
+      "inputs": {
+        "packet": {
+          "tick": 0,
+          "floor": -1,
+          "changes": 0,
+          "turns": 239
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "slow",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_003",
+      "inputs": {
+        "packet": {
+          "tick": 0,
+          "floor": -1,
+          "changes": 0,
+          "turns": 240
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_004",
+      "inputs": {
+        "packet": {
+          "tick": 0,
+          "floor": -1,
+          "changes": 0,
+          "turns": 241
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_005",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": -1,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "slow",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_006",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": -1,
+          "changes": 0,
+          "turns": 239
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "slow",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_007",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": -1,
+          "changes": 0,
+          "turns": 240
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_008",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": -1,
+          "changes": 0,
+          "turns": 241
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_009",
+      "inputs": {
+        "packet": {
+          "tick": 192,
+          "floor": -1,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_010",
+      "inputs": {
+        "packet": {
+          "tick": 192,
+          "floor": -1,
+          "changes": 0,
+          "turns": 239
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_011",
+      "inputs": {
+        "packet": {
+          "tick": 192,
+          "floor": -1,
+          "changes": 0,
+          "turns": 240
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_012",
+      "inputs": {
+        "packet": {
+          "tick": 192,
+          "floor": -1,
+          "changes": 0,
+          "turns": 241
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_013",
+      "inputs": {
+        "packet": {
+          "tick": 48,
+          "floor": -1,
+          "changes": 1,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_014",
+      "inputs": {
+        "packet": {
+          "tick": 0,
+          "floor": 1,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "catch",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_015",
+      "inputs": {
+        "packet": {
+          "tick": 0,
+          "floor": 200,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "catch",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_016",
+      "inputs": {
+        "packet": {
+          "tick": 0,
+          "floor": 201,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "catch",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_017",
+      "inputs": {
+        "packet": {
+          "tick": 96,
+          "floor": 1,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "catch",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_018",
+      "inputs": {
+        "packet": {
+          "tick": 96,
+          "floor": 200,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "catch",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_019",
+      "inputs": {
+        "packet": {
+          "tick": 96,
+          "floor": 201,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "catch",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_020",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": 1,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "spin",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_021",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": 200,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "spin",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_022",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": 201,
+          "changes": 0,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "spin",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_023",
+      "inputs": {
+        "packet": {
+          "tick": 144,
+          "floor": 576,
+          "changes": 1,
+          "turns": 1500
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "spin",
+          "depth": 160
+        }
+      }
+    },
+    {
+      "id": "sense_024",
+      "inputs": {
+        "packet": {
+          "tick": 576,
+          "floor": 1,
+          "changes": 11,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "spin",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_025",
+      "inputs": {
+        "packet": {
+          "tick": 576,
+          "floor": 1,
+          "changes": 12,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_026",
+      "inputs": {
+        "packet": {
+          "tick": 576,
+          "floor": 576,
+          "changes": 12,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    },
+    {
+      "id": "sense_027",
+      "inputs": {
+        "packet": {
+          "tick": 2976,
+          "floor": 96,
+          "changes": 11,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "spin",
+          "depth": 195
+        }
+      }
+    },
+    {
+      "id": "sense_028",
+      "inputs": {
+        "packet": {
+          "tick": 2976,
+          "floor": -1,
+          "changes": 12,
+          "turns": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "mode": "keep",
+          "depth": 0
+        }
+      }
+    }
+  ]
+}

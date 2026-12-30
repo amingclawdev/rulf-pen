@@ -1,0 +1,103 @@
+{
+  "edition": "06.1-preview",
+  "scope": "Three disclosed pairs. Local functional acceptance. Timings omitted.",
+  "menu_revision": {
+    "rechecked": [
+      "menu/menu.rule.json",
+      "menu/evaluate.process.json#judge",
+      "menu/evaluate.process.json",
+      "relay/prepare.process.json",
+      "relay/relay.process.json"
+    ],
+    "reused": 25,
+    "incremental_case_rows": 27,
+    "full_case_rows": 364,
+    "full_matches": 30,
+    "events_replayed": 223
+  },
+  "comparison": {
+    "environment": {
+      "machine": "arm64",
+      "mujoco": "3.15.0",
+      "numpy": "2.2.6",
+      "python": "3.12.7",
+      "system": "Darwin"
+    },
+    "paired_examples": 3,
+    "simulations": [
+      {
+        "pair": "0304",
+        "scene": "standard",
+        "prior_pass": false,
+        "current_pass": true,
+        "turns": 30.41254,
+        "trajectory_sha256": "ab2681c463414fdb9964b84807453055e6396c97612929efab4bb73b2c584d0c",
+        "matched": true
+      },
+      {
+        "pair": "0304",
+        "scene": "thick",
+        "prior_pass": false,
+        "current_pass": true,
+        "turns": 30.40652,
+        "trajectory_sha256": "5cd3678c02058ecaac94b094c12e0a2e6ca0f2b262bd2259ccfeeed29f9395d5",
+        "matched": true
+      },
+      {
+        "pair": "0049",
+        "scene": "standard",
+        "prior_pass": false,
+        "current_pass": false,
+        "turns": 0.03711,
+        "trajectory_sha256": "c16baf703637802493cf68dc0a8b3af28ee91867d53534603b3f22d3333332b2",
+        "matched": true
+      },
+      {
+        "pair": "0049",
+        "scene": "thick",
+        "prior_pass": false,
+        "current_pass": false,
+        "turns": 0.04132,
+        "trajectory_sha256": "37de5dc79fca2a1495b54b453ce9be647394330fee92daf6c1378bc7fab48625",
+        "matched": true
+      },
+      {
+        "pair": "0000",
+        "scene": "standard",
+        "prior_pass": true,
+        "current_pass": true,
+        "turns": 30.72942,
+        "trajectory_sha256": "a9dde4749663699d517da052c9f6c3caddd44964d3ac4da8b1d34be999bd007c",
+        "matched": true
+      },
+      {
+        "pair": "0000",
+        "scene": "thick",
+        "prior_pass": true,
+        "current_pass": true,
+        "turns": 30.75764,
+        "trajectory_sha256": "4f25e1832683e64df43b1857da6705a6fc43e4f8a59403877110b7863e4f012c",
+        "matched": true
+      }
+    ],
+    "prior_and_final_arrays_matched": 12,
+    "bridge_calls": 8,
+    "leaf_outputs_matched": 32,
+    "events_replayed": 399
+  },
+  "extra_edit": {
+    "change": "Local selector limit from 3 to 2",
+    "incremental_case_rows": 29,
+    "full_case_rows": 364,
+    "rechecked": [
+      "choose/choose.rule.json",
+      "choose/evaluate.process.json#judge",
+      "choose/evaluate.process.json",
+      "relay/decide.process.json",
+      "relay/relay.process.json"
+    ],
+    "reused": 25,
+    "full_matches": 30,
+    "events_replayed": 447
+  }
+}

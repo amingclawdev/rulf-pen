@@ -1,0 +1,644 @@
+{
+  "cases": [
+    {
+      "id": "recover_001",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "horizon": 24,
+          "floor": -1,
+          "touch": true,
+          "turns": 0,
+          "tail": 0,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_002",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "horizon": 24,
+          "floor": -1,
+          "touch": false,
+          "turns": 0,
+          "tail": 0,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 0
+        }
+      }
+    },
+    {
+      "id": "recover_003",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "horizon": 24,
+          "floor": 1,
+          "touch": true,
+          "turns": 0,
+          "tail": 0,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 0
+        }
+      }
+    },
+    {
+      "id": "recover_004",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 143,
+          "floor": -1,
+          "touch": true,
+          "turns": 0,
+          "tail": 0,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_005",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 144,
+          "floor": -1,
+          "touch": true,
+          "turns": 0,
+          "tail": 0,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_006",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": false,
+          "turns": 2100,
+          "tail": 1200,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 0
+        }
+      }
+    },
+    {
+      "id": "recover_007",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": 1200,
+          "touch": true,
+          "turns": 2100,
+          "tail": 1200,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 0
+        }
+      }
+    },
+    {
+      "id": "recover_008",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2100,
+          "tail": 1200,
+          "height": 0,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_009",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2100,
+          "tail": 1200,
+          "height": -1,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_010",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2100,
+          "tail": 1200,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_011",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2100,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_012",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2099,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_013",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2100,
+          "tail": 1199,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_014",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2100,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_015",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2000,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_016",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 1999,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_017",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2000,
+          "tail": 1199,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_018",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2000,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_019",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2000,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_020",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 1999,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_021",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2000,
+          "tail": 1199,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_022",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "horizon": 300,
+          "floor": -1,
+          "touch": true,
+          "turns": 2000,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 0
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_023",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 144,
+          "floor": -1,
+          "touch": true,
+          "turns": 1152,
+          "tail": 1152,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_024",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 149,
+          "floor": -1,
+          "touch": true,
+          "turns": 1192,
+          "tail": 1192,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_025",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 149,
+          "floor": -1,
+          "touch": true,
+          "turns": 1191,
+          "tail": 1191,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_026",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 150,
+          "floor": -1,
+          "touch": true,
+          "turns": 1200,
+          "tail": 1200,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_027",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 151,
+          "floor": -1,
+          "touch": true,
+          "turns": 1057,
+          "tail": 1200,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_028",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 168,
+          "floor": -1,
+          "touch": true,
+          "turns": 1176,
+          "tail": 1200,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_029",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 287,
+          "floor": -1,
+          "touch": true,
+          "turns": 2009,
+          "tail": 1200,
+          "height": 90,
+          "reserve": -1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_030",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 288,
+          "floor": -1,
+          "touch": true,
+          "turns": 2016,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    },
+    {
+      "id": "recover_031",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 288,
+          "floor": -1,
+          "touch": true,
+          "turns": 2015,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 1
+        }
+      }
+    },
+    {
+      "id": "recover_032",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "horizon": 299,
+          "floor": -1,
+          "touch": true,
+          "turns": 2093,
+          "tail": 1200,
+          "height": 90,
+          "reserve": 1
+        }
+      },
+      "outputs": {
+        "report": {
+          "grade": 2
+        }
+      }
+    }
+  ]
+}

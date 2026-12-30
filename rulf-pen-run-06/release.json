@@ -1,0 +1,328 @@
+{
+  "engine_sources": {
+    "owner/feedback.py": "7b0373fa74e1a4860eab7b01a46166b14710ed3bd02ec1aaec0642406a167ce9",
+    "owner/paired.py": "13892dff32def27e937f8fa019294907f3a6875736262992905d544a9cfa53ad",
+    "owner/plant.py": "c5872729f701a810a70a6d1a088529747f113f3e09cbb97e1bf14111f780afe1",
+    "owner/previous.py": "209c5018a4666b1a81a7f02fc13bbaea25eebfffad295747d7959dcad5bf4770",
+    "owner/relay.py": "ed3dfb5ce8878f98c2fa7bf7e2f12a9dc912430f79530b5689d05d34c5604e1e",
+    "owner/starts.py": "a735ec54e1c94c1ec0be75170b89d519a5280f2bddb09d74fa379a1960bf8dee",
+    "review/sustain.py": "4f3a0208130cfe005ecb89aa22d9b5b9f7f1541781783674c97741c54e732704"
+  },
+  "files": {
+    "bridge.py": "2aef28af9cf910ef410060328189cd44708cefb99b40544d70d762212fcfae97",
+    "definitions/act/act.rule.json": "c79743fddbbe3766fe329a81ecaa673e7f3a655995a49af0d1d44e3f9a389414",
+    "definitions/act/evaluate.process.json": "15610fe5e6cb9df39ec9d753d3a504d07fcd2ae0761445575c290cfde85a54d6",
+    "definitions/bridge/bridge.rule.json": "35eff2665288ce5d4bcc2e715cc8bad825b6343b1108ca3c78f6a8d32a3fc539",
+    "definitions/bridge/evaluate.process.json": "a8f0a649067791d9ff43570d01250ab48f76f008fee1351d06816b79b010f39b",
+    "definitions/choose/choose.rule.json": "4be3655a6fc031ead1385f5e81c6858db3a0f78f8a1a44eece54d7205824217e",
+    "definitions/choose/evaluate.process.json": "5a575425c6d1671ae3e28cbd04a9bd09019b83114bec3678e13ef60303311241",
+    "definitions/final/evaluate.process.json": "a022db597a7f22af9dd676ff372588c01ce4c8b9c56df8396f48854905d12f18",
+    "definitions/final/final.rule.json": "885a46dab192a8795d33689db387bd4d23d3ddaea577d7c991429523f01f06a6",
+    "definitions/menu/evaluate.process.json": "4803ed58caba310be426f89f33e67cd374cfb5216aa8995a434364a4909a17eb",
+    "definitions/menu/menu.rule.json": "637205cfd7be7505e46fd57dea7222f7a88ad575fea63faebf817975c7f7cb89",
+    "definitions/recover/evaluate.process.json": "8c9582e95d513bf1eacdc6ab4f0c90c377c01e829f037bed58874cdbf54d67f2",
+    "definitions/recover/recover.rule.json": "c535fc92992db0434a0d86245270a4e2eec655c9c56f2736eeb7fc6d60950e0c",
+    "definitions/relay/decide.process.json": "f124bb89b68fca3a12e51a4115c62dcd10ce39fc1636cf4f4f4f8591212e4fa3",
+    "definitions/relay/prepare.process.json": "742f055d3cc27f410c76c28903fb1afcaf307307f1f6d33931f9284f5b4d3b8e",
+    "definitions/relay/relay.process.json": "490ae6701311611cdc7985a5664e6916ca26933176d88b9e4acfe2da904455f9",
+    "definitions/screen/evaluate.process.json": "fbf05db6013ab4c16b450af5412084f3529eedcc69fc8ee259fc403737c2cdc6",
+    "definitions/screen/screen.rule.json": "cc509918bbfbf9e367c7a1eaf0e6200964164858adea1a57cd6bb871957f5411",
+    "definitions/sense/evaluate.process.json": "82e8d01ac31a7cdd7b4d2f18368f94fa3dd504236a61e3964567043e4a257125",
+    "definitions/sense/sense.rule.json": "dcb8119b084f72d50e84cc042ada6da73caecfd061d6bce83e0f5f5592d3d128",
+    "definitions/tune/evaluate.process.json": "5f07ffed2dc7cbb97e8133d73388273565c62b123ff20990b5e522ebf2d0a23b",
+    "definitions/tune/tune.rule.json": "e2bd9317599c8093e1819dd51c29577fec4ef10dc5fffdc00d6d0e88a4841bd2",
+    "drops.json": "4fc9007cbb8f88fc988e78b6530af81a11eab3414317d62f0b1d29cf07385507",
+    "flows.py": "012d4e78020d93d5e08d234b89ba4591b89cf818001c2217983776419bceed22",
+    "methods/act/act.py": "156da6293edf253e26787131f6c01ccfac759181bf3bb28ffc337fd3498df396",
+    "methods/bridge/bridge.py": "ffaf8aa3bde7041dc53efe7e9e54bb1b764bd26d7f56f7908b2abf989f5aa704",
+    "methods/choose/choose.py": "fe7f789942d21471d4fe5af3e28080ed272cdec83a8ce86fa95f9a32091b6e91",
+    "methods/final/final.py": "373831161944bd68cf6753e2556d9f518f614cdd7b1ea3bffa5b358e84a19794",
+    "methods/menu/menu.py": "c293893fd34b84c09b2ae394cf60af916c785ed5a11a07029e03bae08ba99c10",
+    "methods/recover/recover.py": "513c1f65b0c24cf425ccabdb8a2a69c0e45644eee334b5d3f7e55f72102461d6",
+    "methods/screen/screen.py": "377973ed78a318c0fc01b867d818229bbca6c74f3f51fcee0f5565d07cd4d462",
+    "methods/sense/sense.py": "c97de05fed484bfcc8c620ca38da7fa05d25de962295c4bb95562f0cb2d74203",
+    "methods/tune/tune.py": "6dc5f98ecf4c7850531bc8505dbe709fb474769722f8d5611283024d7c30cc3e",
+    "physics.py": "56dc62940e40030a94083d05630020653da315991818a45b14fe071846a17309",
+    "requirements.lock": "6b7576716aee4f88221987eef6d6037fcd2e7f5488611828a8148a467e2ae85c",
+    "run.py": "7af12e35f4e3e04a11c8bd81719577a4aa8fe8655b3c893bbd7aef25b02816fd",
+    "sustain.py": "4f3a0208130cfe005ecb89aa22d9b5b9f7f1541781783674c97741c54e732704",
+    "versions/v1/definitions/menu/menu.rule.json": "eea862083d5e352967692b91ca02a616aa8f44e7a9508e0a8d36e2825ad77e9f",
+    "versions/v1/methods/menu/menu.py": "b858a29fa07a3a75228186a5b6338cdc4920f667c3d1ee8037b3b06433e9dd72"
+  },
+  "format": "pen-lab-offline/1",
+  "freeze_sha256": "166021fcc06885887d085042b772f460656a3727858264302d2ba6322762958b",
+  "inputs": {
+    "sources/eval.py": "9130a1f182bdc7e12cc4635c536236ebbe925ad14209e1d6a874ff2af6d86205",
+    "sources/scene.npz": "04d32013c179d2f3272e0d4bb07e473465a25f9193ab30be94ae449903fd22cc",
+    "sources/start.py": "368f884395b913b64ce7be47b8584a9b9366d20922ba7a3625e54c3f72422f5e"
+  },
+  "original_index_sha256": "95f9f6996ad10eb4ad11584bec2236a550de527b71016e375e6acf6168ff6f61",
+  "original_platform": {
+    "os": "macOS-26.5.1-arm64-arm-64bit",
+    "python": "3.12.7 (main, Oct 16 2024, 07:12:08) [Clang 18.1.8 ]"
+  },
+  "plan": {
+    "act": [
+      "act"
+    ],
+    "bridge": [
+      "bridge"
+    ],
+    "choose": [
+      "choose"
+    ],
+    "decide": [
+      "bridge",
+      "choose"
+    ],
+    "final": [
+      "final"
+    ],
+    "menu": [
+      "menu"
+    ],
+    "prepare": [
+      "screen",
+      "menu"
+    ],
+    "recover": [
+      "recover"
+    ],
+    "relay": [
+      "screen",
+      "menu",
+      "bridge",
+      "choose"
+    ],
+    "screen": [
+      "screen"
+    ],
+    "sense": [
+      "sense"
+    ],
+    "tune": [
+      "tune"
+    ]
+  },
+  "processes": {
+    "act/evaluate.process.json": "definitions/act/evaluate.process.json",
+    "bridge/evaluate.process.json": "definitions/bridge/evaluate.process.json",
+    "choose/evaluate.process.json": "definitions/choose/evaluate.process.json",
+    "final/evaluate.process.json": "definitions/final/evaluate.process.json",
+    "menu/evaluate.process.json": "definitions/menu/evaluate.process.json",
+    "recover/evaluate.process.json": "definitions/recover/evaluate.process.json",
+    "relay/decide.process.json": "definitions/relay/decide.process.json",
+    "relay/prepare.process.json": "definitions/relay/prepare.process.json",
+    "relay/relay.process.json": "definitions/relay/relay.process.json",
+    "screen/evaluate.process.json": "definitions/screen/evaluate.process.json",
+    "sense/evaluate.process.json": "definitions/sense/evaluate.process.json",
+    "tune/evaluate.process.json": "definitions/tune/evaluate.process.json"
+  },
+  "selected": "v2",
+  "versions": {
+    "v1": {
+      "bindings": {
+        "act": {
+          "address": "act/act.rule.json",
+          "cases_sha256": "a059722dd2c1527e7bc0ad952773727232da01f2aa7a0902e55ab54464023e03",
+          "definition": "definitions/act/act.rule.json",
+          "definition_sha256": "c79743fddbbe3766fe329a81ecaa673e7f3a655995a49af0d1d44e3f9a389414",
+          "entry": "run",
+          "file": "methods/act/act.py"
+        },
+        "bridge": {
+          "address": "bridge/bridge.rule.json",
+          "cases_sha256": "458099838419b8d0517fd57c7a65d11cabb7800acaa655bdde06886412526601",
+          "definition": "definitions/bridge/bridge.rule.json",
+          "definition_sha256": "35eff2665288ce5d4bcc2e715cc8bad825b6343b1108ca3c78f6a8d32a3fc539",
+          "entry": "run",
+          "file": "methods/bridge/bridge.py"
+        },
+        "choose": {
+          "address": "choose/choose.rule.json",
+          "cases_sha256": "ed405fd4dc5d79f49b7b4a0c38366ad22fc7b84962e534a517fddb119a78e85f",
+          "definition": "definitions/choose/choose.rule.json",
+          "definition_sha256": "4be3655a6fc031ead1385f5e81c6858db3a0f78f8a1a44eece54d7205824217e",
+          "entry": "run",
+          "file": "methods/choose/choose.py"
+        },
+        "final": {
+          "address": "final/final.rule.json",
+          "cases_sha256": "856f886c5d91e1c214c6da5bf7d29316d42808d09104b297caa87fdb515f8858",
+          "definition": "definitions/final/final.rule.json",
+          "definition_sha256": "885a46dab192a8795d33689db387bd4d23d3ddaea577d7c991429523f01f06a6",
+          "entry": "run",
+          "file": "methods/final/final.py"
+        },
+        "menu": {
+          "address": "menu/menu.rule.json",
+          "cases_sha256": "ffac941e2cdd8a6e40863b1251e3ac3a673ef498d9bfeb762b7fcc7596f87203",
+          "definition": "versions/v1/definitions/menu/menu.rule.json",
+          "definition_sha256": "eea862083d5e352967692b91ca02a616aa8f44e7a9508e0a8d36e2825ad77e9f",
+          "entry": "run",
+          "file": "versions/v1/methods/menu/menu.py"
+        },
+        "recover": {
+          "address": "recover/recover.rule.json",
+          "cases_sha256": "f6e7eb25baad23339793ea4d03009be9df10570a94cfa9a3a18558661889f596",
+          "definition": "definitions/recover/recover.rule.json",
+          "definition_sha256": "c535fc92992db0434a0d86245270a4e2eec655c9c56f2736eeb7fc6d60950e0c",
+          "entry": "run",
+          "file": "methods/recover/recover.py"
+        },
+        "screen": {
+          "address": "screen/screen.rule.json",
+          "cases_sha256": "bf7e4fda122796ac9b82dc46cde823ca157ad8cdce40d4703499918b313491f7",
+          "definition": "definitions/screen/screen.rule.json",
+          "definition_sha256": "cc509918bbfbf9e367c7a1eaf0e6200964164858adea1a57cd6bb871957f5411",
+          "entry": "run",
+          "file": "methods/screen/screen.py"
+        },
+        "sense": {
+          "address": "sense/sense.rule.json",
+          "cases_sha256": "9ab002ca2f251d3c76612d0f8d28ca8b78e48bd2cb0ad400b75202dc7d22b66a",
+          "definition": "definitions/sense/sense.rule.json",
+          "definition_sha256": "dcb8119b084f72d50e84cc042ada6da73caecfd061d6bce83e0f5f5592d3d128",
+          "entry": "run",
+          "file": "methods/sense/sense.py"
+        },
+        "tune": {
+          "address": "tune/tune.rule.json",
+          "cases_sha256": "d00ada7690f04779bf63a135748330e783ac6f35e58d0b724061a115e01f4a12",
+          "definition": "definitions/tune/tune.rule.json",
+          "definition_sha256": "e2bd9317599c8093e1819dd51c29577fec4ef10dc5fffdc00d6d0e88a4841bd2",
+          "entry": "run",
+          "file": "methods/tune/tune.py"
+        }
+      },
+      "methods": {
+        "act": "156da6293edf253e26787131f6c01ccfac759181bf3bb28ffc337fd3498df396",
+        "bridge": "ffaf8aa3bde7041dc53efe7e9e54bb1b764bd26d7f56f7908b2abf989f5aa704",
+        "choose": "fe7f789942d21471d4fe5af3e28080ed272cdec83a8ce86fa95f9a32091b6e91",
+        "final": "373831161944bd68cf6753e2556d9f518f614cdd7b1ea3bffa5b358e84a19794",
+        "menu": "b858a29fa07a3a75228186a5b6338cdc4920f667c3d1ee8037b3b06433e9dd72",
+        "recover": "513c1f65b0c24cf425ccabdb8a2a69c0e45644eee334b5d3f7e55f72102461d6",
+        "screen": "377973ed78a318c0fc01b867d818229bbca6c74f3f51fcee0f5565d07cd4d462",
+        "sense": "c97de05fed484bfcc8c620ca38da7fa05d25de962295c4bb95562f0cb2d74203",
+        "tune": "6dc5f98ecf4c7850531bc8505dbe709fb474769722f8d5611283024d7c30cc3e"
+      },
+      "policy": "2b3ee10523b2c71108b27a685a47e37dc7adea35b320d58cdba6addff382dc3d",
+      "snapshots": {
+        "act": "10a47924f103757f1ea52a8f42f882cd0e4ec76e5808d2a8f8d42f79ae4e3ad1",
+        "bridge": "9ff4123a2208fef26857c9a6b91990850b7b9f271ce50c59ae9ce34d058a8a20",
+        "choose": "0ad0d5f3be0a0a0118aac3cb1f7ee5d76118acfee5fbc9867058f0596922fbfd",
+        "decide": "18543c58f4dbc399c2ad3c8b1a5d60d79f69cde11b2d19d92aec0ec7ac827e28",
+        "final": "a62e4c4c5f6ed45817db0f28b97594ce7f32d245fc2ad73e88f1ba7ef41980fd",
+        "menu": "737b3ab5312864e588566d2a9252e50c3ec972e761e348ab0488b10e9cecfcd4",
+        "prepare": "f7eca6ce6a101d8f3779a2292a89770b278647cfa48bd7d3f696a1510ca48765",
+        "recover": "17ef41efb9ff8ecd4bace697e1b2472f21fd878b36dd15a495acf64d28f0dd18",
+        "relay": "a159d62284f803c9dbba633b67e74858a36b7d743a6d05f7622b1480023d74b1",
+        "screen": "02011a768b13fdda493dda6502d6a488d5b523a49bdafe0e1426542969f90d10",
+        "sense": "cc7ecf9df9eb254ce16758b2cd6b69fe3993493444612002437fec7ae6d8ccca",
+        "tune": "bc55560fed8c4a497dda58f9d617951e9f30e63afb0107cbb6b90f805d27048c"
+      }
+    },
+    "v2": {
+      "bindings": {
+        "act": {
+          "address": "act/act.rule.json",
+          "cases_sha256": "a059722dd2c1527e7bc0ad952773727232da01f2aa7a0902e55ab54464023e03",
+          "definition": "definitions/act/act.rule.json",
+          "definition_sha256": "c79743fddbbe3766fe329a81ecaa673e7f3a655995a49af0d1d44e3f9a389414",
+          "entry": "run",
+          "file": "methods/act/act.py"
+        },
+        "bridge": {
+          "address": "bridge/bridge.rule.json",
+          "cases_sha256": "458099838419b8d0517fd57c7a65d11cabb7800acaa655bdde06886412526601",
+          "definition": "definitions/bridge/bridge.rule.json",
+          "definition_sha256": "35eff2665288ce5d4bcc2e715cc8bad825b6343b1108ca3c78f6a8d32a3fc539",
+          "entry": "run",
+          "file": "methods/bridge/bridge.py"
+        },
+        "choose": {
+          "address": "choose/choose.rule.json",
+          "cases_sha256": "ed405fd4dc5d79f49b7b4a0c38366ad22fc7b84962e534a517fddb119a78e85f",
+          "definition": "definitions/choose/choose.rule.json",
+          "definition_sha256": "4be3655a6fc031ead1385f5e81c6858db3a0f78f8a1a44eece54d7205824217e",
+          "entry": "run",
+          "file": "methods/choose/choose.py"
+        },
+        "final": {
+          "address": "final/final.rule.json",
+          "cases_sha256": "856f886c5d91e1c214c6da5bf7d29316d42808d09104b297caa87fdb515f8858",
+          "definition": "definitions/final/final.rule.json",
+          "definition_sha256": "885a46dab192a8795d33689db387bd4d23d3ddaea577d7c991429523f01f06a6",
+          "entry": "run",
+          "file": "methods/final/final.py"
+        },
+        "menu": {
+          "address": "menu/menu.rule.json",
+          "cases_sha256": "18f966d2f2c5b8e87e4c7b8d1d5de399fa8907115b03dc4a19e5763af0595f15",
+          "definition": "definitions/menu/menu.rule.json",
+          "definition_sha256": "637205cfd7be7505e46fd57dea7222f7a88ad575fea63faebf817975c7f7cb89",
+          "entry": "run",
+          "file": "methods/menu/menu.py"
+        },
+        "recover": {
+          "address": "recover/recover.rule.json",
+          "cases_sha256": "f6e7eb25baad23339793ea4d03009be9df10570a94cfa9a3a18558661889f596",
+          "definition": "definitions/recover/recover.rule.json",
+          "definition_sha256": "c535fc92992db0434a0d86245270a4e2eec655c9c56f2736eeb7fc6d60950e0c",
+          "entry": "run",
+          "file": "methods/recover/recover.py"
+        },
+        "screen": {
+          "address": "screen/screen.rule.json",
+          "cases_sha256": "bf7e4fda122796ac9b82dc46cde823ca157ad8cdce40d4703499918b313491f7",
+          "definition": "definitions/screen/screen.rule.json",
+          "definition_sha256": "cc509918bbfbf9e367c7a1eaf0e6200964164858adea1a57cd6bb871957f5411",
+          "entry": "run",
+          "file": "methods/screen/screen.py"
+        },
+        "sense": {
+          "address": "sense/sense.rule.json",
+          "cases_sha256": "9ab002ca2f251d3c76612d0f8d28ca8b78e48bd2cb0ad400b75202dc7d22b66a",
+          "definition": "definitions/sense/sense.rule.json",
+          "definition_sha256": "dcb8119b084f72d50e84cc042ada6da73caecfd061d6bce83e0f5f5592d3d128",
+          "entry": "run",
+          "file": "methods/sense/sense.py"
+        },
+        "tune": {
+          "address": "tune/tune.rule.json",
+          "cases_sha256": "d00ada7690f04779bf63a135748330e783ac6f35e58d0b724061a115e01f4a12",
+          "definition": "definitions/tune/tune.rule.json",
+          "definition_sha256": "e2bd9317599c8093e1819dd51c29577fec4ef10dc5fffdc00d6d0e88a4841bd2",
+          "entry": "run",
+          "file": "methods/tune/tune.py"
+        }
+      },
+      "methods": {
+        "act": "156da6293edf253e26787131f6c01ccfac759181bf3bb28ffc337fd3498df396",
+        "bridge": "ffaf8aa3bde7041dc53efe7e9e54bb1b764bd26d7f56f7908b2abf989f5aa704",
+        "choose": "fe7f789942d21471d4fe5af3e28080ed272cdec83a8ce86fa95f9a32091b6e91",
+        "final": "373831161944bd68cf6753e2556d9f518f614cdd7b1ea3bffa5b358e84a19794",
+        "menu": "c293893fd34b84c09b2ae394cf60af916c785ed5a11a07029e03bae08ba99c10",
+        "recover": "513c1f65b0c24cf425ccabdb8a2a69c0e45644eee334b5d3f7e55f72102461d6",
+        "screen": "377973ed78a318c0fc01b867d818229bbca6c74f3f51fcee0f5565d07cd4d462",
+        "sense": "c97de05fed484bfcc8c620ca38da7fa05d25de962295c4bb95562f0cb2d74203",
+        "tune": "6dc5f98ecf4c7850531bc8505dbe709fb474769722f8d5611283024d7c30cc3e"
+      },
+      "policy": "9ee8b65205ff6a67de7f44c0de508f8706c7ea71b4bf8dcc46b516001929560b",
+      "snapshots": {
+        "act": "10a47924f103757f1ea52a8f42f882cd0e4ec76e5808d2a8f8d42f79ae4e3ad1",
+        "bridge": "9ff4123a2208fef26857c9a6b91990850b7b9f271ce50c59ae9ce34d058a8a20",
+        "choose": "0ad0d5f3be0a0a0118aac3cb1f7ee5d76118acfee5fbc9867058f0596922fbfd",
+        "decide": "18543c58f4dbc399c2ad3c8b1a5d60d79f69cde11b2d19d92aec0ec7ac827e28",
+        "final": "a62e4c4c5f6ed45817db0f28b97594ce7f32d245fc2ad73e88f1ba7ef41980fd",
+        "menu": "a6d93f8734c33e6ba357d8921b22f9a7f7ff1cd5eab6cbe27aa9171f080426eb",
+        "prepare": "a6784102280e905bd548f24f3c07a768dd0752b25bcb9b21de79b2d9d481bc06",
+        "recover": "17ef41efb9ff8ecd4bace697e1b2472f21fd878b36dd15a495acf64d28f0dd18",
+        "relay": "201693fbd44e7fb5a73d6f93b5b038f05df7ea92acbc4cf186c51c4a268d82e6",
+        "screen": "02011a768b13fdda493dda6502d6a488d5b523a49bdafe0e1426542969f90d10",
+        "sense": "cc7ecf9df9eb254ce16758b2cd6b69fe3993493444612002437fec7ae6d8ccca",
+        "tune": "bc55560fed8c4a497dda58f9d617951e9f30e63afb0107cbb6b90f805d27048c"
+      }
+    }
+  }
+}

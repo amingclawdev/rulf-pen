@@ -1,0 +1,11 @@
+Rulf Pen Lab
+Copyright 2026 Rulf Pen Lab contributors
+
+This repository contains the Pen Lab controllers, contract declarations,
+verification cases, local tools and experiment records. The original Pen Lab
+materials are licensed under the Apache License, Version 2.0.
+
+The simulation builds on Jiayi Weng's pen-spinning work in
+Trinkle23897/beating-neural-nets, commit bbf62bc062c414a93d293769867ca0a9adfae2ae.
+See THIRD_PARTY.md for upstream inputs, credits and separately supplied materials.
+The example is a simulation and does not represent an official challenge score.

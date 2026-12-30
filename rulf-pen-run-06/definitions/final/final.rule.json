@@ -1,0 +1,23 @@
+{
+  "format": "rf-kernel/1",
+  "kind": "rule",
+  "definition": {
+    "id": "final",
+    "name": "Count paired safety and full successes for two frozen controllers",
+    "meaning": "Compare the baseline and the single final controller frozen before the holdout. The assessor separately verifies their identities, the environment, the ordered seeds and all raw trials. This rule only checks the packet and counts observations. A safe trial has hand contact, no floor contact over the entire trial and valid physics. A pass additionally requires at least ten effective net turns. At every position pass must imply safe. Equal policy hashes require identical results. For each endpoint separately, both means that standard and thick each score 1 at the same seed index. In each comparison of base with final, count 11 as retained, 01 as gained, 10 as lost and 00 as failed. Initial equals retained plus lost. Final equals retained plus gained. Set near_safe and near_pass independently when the respective final count for both pens is at least 1014. Set all_safe and all_pass independently when that count is 1024. Only near_pass establishes near-complete full success in this sample. The rule makes no population inference or policy selection.",
+    "inputs": [
+      {
+        "name": "packet",
+        "type": "record",
+        "meaning": "Exactly n (integer 1024), seeds (ordered seed list hash), env (environment manifest hash), base and final. Each controller record contains exactly policy (controller hash), standard and thick. Each pen record contains exactly safe and pass, each a string of 1024 ASCII binary digits in the same seed order, with 1 for success. Every hash is a string of 64 lowercase hexadecimal digits representing SHA256."
+      }
+    ],
+    "outputs": [
+      {
+        "name": "report",
+        "type": "record",
+        "meaning": "If invalid, return exactly status blocked. Otherwise return exactly status ok, standard, thick, both and the four booleans near_safe, all_safe, near_pass, all_pass. Each of standard, thick and both contains exactly safe and pass. Each of those contains exactly initial, final, retained, gained, lost and failed as integer counts."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1160 @@
+{
+  "cases": [
+    {
+      "id": "tune_001",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": []
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": -1,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_002",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 2,
+            "turns": 2700,
+            "tail": 1350
+          },
+          "options": [
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 3400,
+              "tail": 1700,
+              "effort": 3,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": -1,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_003",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 1,
+            "turns": 1850,
+            "tail": 925
+          },
+          "options": [
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 3400,
+              "tail": 1700,
+              "effort": 3,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": -1,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_004",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 1,
+            "turns": 1851,
+            "tail": 925
+          },
+          "options": [
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 3400,
+              "tail": 1700,
+              "effort": 3,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": -1,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_005",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 1,
+            "turns": 1849,
+            "tail": 924
+          },
+          "options": [
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2348,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": -1,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_006",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 1,
+            "turns": 1849,
+            "tail": 924
+          },
+          "options": [
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2349,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 2,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_007",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 1,
+            "turns": 1849,
+            "tail": 924
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 1,
+              "reserve": 0,
+              "turns": 3500,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": -1,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_008",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 1,
+            "turns": 1849,
+            "tail": 924
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 2348,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 3,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2349,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 3,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_009",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 1,
+              "reserve": 0,
+              "turns": 3500,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 5,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 5,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_010",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 5,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 1,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_011",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 2,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_012",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1700,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 2,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_013",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 3400,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 2,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_014",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 3,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 2,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_015",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 2,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_016",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1700,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_017",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 3400,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_018",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 3,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_019",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": 1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_020",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1700,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 3400,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_021",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1700,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 3,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_022",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1700,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_023",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 3400,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 3,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_024",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 3400,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_025",
+      "inputs": {
+        "packet": {
+          "mode": "slow",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 3,
+              "height": 90
+            },
+            {
+              "index": 2,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 0,
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "tune_026",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": []
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": -1,
+          "limit": 4
+        }
+      }
+    },
+    {
+      "id": "tune_027",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "original": {
+            "grade": 2,
+            "turns": 2700,
+            "tail": 1350
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 1,
+              "reserve": 0,
+              "turns": 3500,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 4,
+              "grade": 1,
+              "reserve": 1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 4,
+          "limit": 4
+        }
+      }
+    },
+    {
+      "id": "tune_028",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "original": {
+            "grade": 2,
+            "turns": 2700,
+            "tail": 1350
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 1,
+              "reserve": 1,
+              "turns": 3400,
+              "tail": 1700,
+              "effort": 3,
+              "height": 120
+            },
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 1,
+          "limit": 4
+        }
+      }
+    },
+    {
+      "id": "tune_029",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 3400,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1700,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 1,
+          "limit": 4
+        }
+      }
+    },
+    {
+      "id": "tune_030",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "original": {
+            "grade": 1,
+            "turns": 1849,
+            "tail": 924
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 3,
+              "height": 90
+            },
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 3400,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 1,
+          "limit": 4
+        }
+      }
+    },
+    {
+      "id": "tune_031",
+      "inputs": {
+        "packet": {
+          "mode": "spin",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 120
+            },
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 3,
+              "height": 90
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 1,
+          "limit": 4
+        }
+      }
+    },
+    {
+      "id": "tune_032",
+      "inputs": {
+        "packet": {
+          "mode": "catch",
+          "original": {
+            "grade": 0,
+            "turns": 3200,
+            "tail": 1600
+          },
+          "options": [
+            {
+              "index": 0,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 90
+            },
+            {
+              "index": 1,
+              "grade": 2,
+              "reserve": -1,
+              "turns": 2700,
+              "tail": 1500,
+              "effort": 24,
+              "height": 120
+            }
+          ]
+        }
+      },
+      "outputs": {
+        "report": {
+          "index": 1,
+          "limit": 4
+        }
+      }
+    }
+  ]
+}

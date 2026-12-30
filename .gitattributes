@@ -1,0 +1,10 @@
+# Preserve the exact experiment bytes on every checkout.
+rulf-pen-run-06/** -text
+rulf-pen-k0-06/** -text
+experiments/** -text
+*.csv -text
+*.json -text
+*.md text eol=lf
+LICENSE text eol=lf
+NOTICE text eol=lf
+tools/*.py text eol=lf

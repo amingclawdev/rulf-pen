@@ -1,0 +1,34 @@
+{
+  "edition": "06.1-preview",
+  "experiment": "Pen Lab / round 06",
+  "freeze_sha256": "166021fcc06885887d085042b772f460656a3727858264302d2ba6322762958b",
+  "frozen_policy": "9ee8b65205ff6a67de7f44c0de508f8706c7ea71b4bf8dcc46b516001929560b",
+  "kernel_manifest_sha256": "382680a097354d3cc412f69402b960b7392cfc7ee7304ca5963c2c4e5b88e25c",
+  "methods": {
+    "act": "156da6293edf253e26787131f6c01ccfac759181bf3bb28ffc337fd3498df396",
+    "bridge": "ffaf8aa3bde7041dc53efe7e9e54bb1b764bd26d7f56f7908b2abf989f5aa704",
+    "choose": "fe7f789942d21471d4fe5af3e28080ed272cdec83a8ce86fa95f9a32091b6e91",
+    "final": "373831161944bd68cf6753e2556d9f518f614cdd7b1ea3bffa5b358e84a19794",
+    "menu": "c293893fd34b84c09b2ae394cf60af916c785ed5a11a07029e03bae08ba99c10",
+    "recover": "513c1f65b0c24cf425ccabdb8a2a69c0e45644eee334b5d3f7e55f72102461d6",
+    "screen": "377973ed78a318c0fc01b867d818229bbca6c74f3f51fcee0f5565d07cd4d462",
+    "sense": "c97de05fed484bfcc8c620ca38da7fa05d25de962295c4bb95562f0cb2d74203",
+    "tune": "6dc5f98ecf4c7850531bc8505dbe709fb474769722f8d5611283024d7c30cc3e"
+  },
+  "processes": {
+    "act/evaluate.process.json": "15610fe5e6cb9df39ec9d753d3a504d07fcd2ae0761445575c290cfde85a54d6",
+    "bridge/evaluate.process.json": "a8f0a649067791d9ff43570d01250ab48f76f008fee1351d06816b79b010f39b",
+    "choose/evaluate.process.json": "5a575425c6d1671ae3e28cbd04a9bd09019b83114bec3678e13ef60303311241",
+    "final/evaluate.process.json": "a022db597a7f22af9dd676ff372588c01ce4c8b9c56df8396f48854905d12f18",
+    "menu/evaluate.process.json": "4803ed58caba310be426f89f33e67cd374cfb5216aa8995a434364a4909a17eb",
+    "recover/evaluate.process.json": "8c9582e95d513bf1eacdc6ab4f0c90c377c01e829f037bed58874cdbf54d67f2",
+    "relay/decide.process.json": "f124bb89b68fca3a12e51a4115c62dcd10ce39fc1636cf4f4f4f8591212e4fa3",
+    "relay/prepare.process.json": "742f055d3cc27f410c76c28903fb1afcaf307307f1f6d33931f9284f5b4d3b8e",
+    "relay/relay.process.json": "490ae6701311611cdc7985a5664e6916ca26933176d88b9e4acfe2da904455f9",
+    "screen/evaluate.process.json": "fbf05db6013ab4c16b450af5412084f3529eedcc69fc8ee259fc403737c2cdc6",
+    "sense/evaluate.process.json": "82e8d01ac31a7cdd7b4d2f18368f94fa3dd504236a61e3964567043e4a257125",
+    "tune/evaluate.process.json": "5f07ffed2dc7cbb97e8133d73388273565c62b123ff20990b5e522ebf2d0a23b"
+  },
+  "release_conditions": "Three disclosed starts, two sizes per start. No new blind test.",
+  "selected": "v2"
+}
